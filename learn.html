@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn - Learno</title>
+    <link rel="stylesheet" href="learn.css">
+    
+</head>
+<body>
+
+    <!-- NAV -->
+    <div class="div">
+        <h1><span>LEARNO</span></h1>
+        <div class="login">
+            <a href="home.html"><button class="btn">Home</button></a>
+            <a href="about.html"><button class="btn">About Us</button></a>
+            <a href="login.html"><button class="btn">Login</button></a>
+        </div>
+    </div>
+
+    
+    <div class="div1">
+        <h1>LEARN WITH <span>LEARNO</span></h1>
+        <p>Pick a topic below and start your journey. Click any subtopic to dive in!</p>
+    </div>
+
+    
+    <div class="moving">
+        <marquee>DSA &nbsp;•&nbsp; MATH FOR AI &nbsp;•&nbsp; FULL STACK WEB DEV &nbsp;•&nbsp; LEARN SMARTER WITH <span>LEARNO</span> &nbsp;•&nbsp; ENROLL NOW!</marquee>
+    </div>
+
+    
+    <div class="topic-tabs">
+        <button class="tab-btn active" onclick="showTopic('dsa', this)">📊 DSA</button>
+        <button class="tab-btn" onclick="showTopic('math', this)">🧮 MATH FOR AI</button>
+        <button class="tab-btn" onclick="showTopic('fwd', this)">🌐 FULL STACK WEB DEV</button>
+    </div>
+
+    <!-- ═══════════════════════════════════════ DSA ═══════════════════════════════════════ -->
+    <div class="content-area active" id="dsa">
+        <h2><span>Data Structures & Algorithms (DSA)</span></h2>
+        <p>Master the core building blocks of computer science. DSA is essential for cracking coding interviews and writing efficient software.</p>
+
+        
+
+        <div class="subtopic-grid">
+            <div class="subtopic-card" onclick="showLesson('dsa-arrays')">
+                <h3>📦 Arrays & Strings</h3>
+                <p>Indexing, sliding window, two-pointer</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-ll')">
+                <h3>🔗 Linked Lists</h3>
+                <p>Singly, doubly, circular lists</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-stack')">
+                <h3>📚 Stacks & Queues</h3>
+                <p>LIFO/FIFO, monotonic stack</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-tree')">
+                <h3>🌲 Trees & BST</h3>
+                <p>Binary trees, traversals, BST ops</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-graph')">
+                <h3>🕸️ Graphs</h3>
+                <p>BFS, DFS, shortest path, MST</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-heap')">
+                <h3>🏔️ Heaps & Priority Queue</h3>
+                <p>Min/max heap, heapify, k-th element</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-sort')">
+                <h3>🔢 Sorting Algorithms</h3>
+                <p>Merge, quick, heap, radix sort</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-dp')">
+                <h3>💡 Dynamic Programming</h3>
+                <p>Memoization, tabulation, knapsack</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-search')">
+                <h3>🔍 Searching</h3>
+                <p>Binary search, interpolation search</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-hash')">
+                <h3>🗂️ Hashing</h3>
+                <p>Hash maps, collision handling</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-trie')">
+                <h3>🌳 Tries</h3>
+                <p>Prefix trees, autocomplete, word search</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('dsa-complexity')">
+                <h3>⏱️ Complexity Analysis</h3>
+                <p>Big-O, time & space trade-offs</p>
+            </div>
+        </div>
+
+        <!-- LESSON PANELS for DSA -->
+        <div class="lesson-panel" id="dsa-arrays">
+            <h3>📦 Arrays & Strings</h3>
+            <ul>
+                <li>Arrays store elements in contiguous memory; access is O(1) by index.</li>
+                <li><b>Two-Pointer Technique:</b> Use two indices moving inward/outward to solve pair-sum, palindrome, and container problems in O(n).</li>
+                <li><b>Sliding Window:</b> Maintain a dynamic window of size k to find max/min subarray sums, longest substring without repeating characters.</li>
+                <li><b>Prefix Sum:</b> Precompute cumulative sums to answer range-sum queries in O(1).</li>
+                <li><b>Key Problems:</b> Two Sum, Longest Substring Without Repeating Characters, Maximum Subarray (Kadane's), Trapping Rainwater.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-arrays')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-ll">
+            <h3>🔗 Linked Lists</h3>
+            <ul>
+                <li>A linked list is a chain of nodes each holding data and a pointer to the next node.</li>
+                <li><b>Singly vs Doubly:</b> Singly has one pointer (next); doubly has two (prev + next) enabling backward traversal.</li>
+                <li><b>Floyd's Cycle Detection:</b> Use slow/fast pointers to detect cycles in O(n) time, O(1) space.</li>
+                <li><b>Reversal:</b> Iterative reversal in O(n) using three pointers (prev, curr, next).</li>
+                <li><b>Key Problems:</b> Reverse a Linked List, Merge Two Sorted Lists, Detect Cycle, LRU Cache.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-ll')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-stack">
+            <h3>📚 Stacks & Queues</h3>
+            <ul>
+                <li><b>Stack (LIFO):</b> Push/pop from the same end. Used in function call management, undo operations, expression parsing.</li>
+                <li><b>Queue (FIFO):</b> Enqueue at back, dequeue from front. Used in BFS, task scheduling.</li>
+                <li><b>Monotonic Stack:</b> Maintains increasing or decreasing order — perfect for "Next Greater Element" problems.</li>
+                <li><b>Deque:</b> Double-ended queue allows O(1) access from both ends — sliding window maximum uses deque.</li>
+                <li><b>Key Problems:</b> Valid Parentheses, Min Stack, Daily Temperatures, Sliding Window Maximum.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-stack')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-tree">
+            <h3>🌲 Trees & BST</h3>
+            <ul>
+                <li>A binary tree has at most two children per node. A BST keeps left &lt; root &lt; right.</li>
+                <li><b>Traversals:</b> Inorder (sorted output for BST), Preorder (copy tree), Postorder (delete tree), Level-order (BFS).</li>
+                <li><b>Height & Depth:</b> Height = longest path to leaf; depth = path from root to node.</li>
+                <li><b>AVL / Red-Black Trees:</b> Self-balancing BSTs guaranteeing O(log n) search/insert/delete.</li>
+                <li><b>Key Problems:</b> Maximum Depth, Lowest Common Ancestor, Validate BST, Serialize & Deserialize.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-tree')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-graph">
+            <h3>🕸️ Graphs</h3>
+            <ul>
+                <li>Graphs = vertices + edges. Can be directed/undirected, weighted/unweighted, cyclic/acyclic.</li>
+                <li><b>BFS:</b> Uses queue; finds shortest path in unweighted graphs; level-order exploration.</li>
+                <li><b>DFS:</b> Uses stack/recursion; topological sort, connected components, cycle detection.</li>
+                <li><b>Dijkstra's Algorithm:</b> Shortest path in weighted graphs (non-negative weights) using a min-heap — O((V+E) log V).</li>
+                <li><b>Union-Find (DSU):</b> Efficiently checks if two nodes are connected; used for Kruskal's MST.</li>
+                <li><b>Key Problems:</b> Number of Islands, Course Schedule, Network Delay Time, Word Ladder.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-graph')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-heap">
+            <h3>🏔️ Heaps & Priority Queue</h3>
+            <ul>
+                <li>A heap is a complete binary tree. <b>Min-heap:</b> parent ≤ children. <b>Max-heap:</b> parent ≥ children.</li>
+                <li>Insert and extract-min/max both run in O(log n); build-heap is O(n).</li>
+                <li><b>Priority Queue:</b> Abstract data type implemented via heap — always serves the highest/lowest priority element first.</li>
+                <li><b>K-th Largest:</b> Maintain a min-heap of size k; the root is always the k-th largest element.</li>
+                <li><b>Key Problems:</b> Kth Largest Element, Merge K Sorted Lists, Top K Frequent Elements, Median of Data Stream.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-heap')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-sort">
+            <h3>🔢 Sorting Algorithms</h3>
+            <ul>
+                <li><b>Merge Sort:</b> Divide & conquer; stable; O(n log n) always; extra O(n) space.</li>
+                <li><b>Quick Sort:</b> Pivot-based partitioning; O(n log n) average, O(n²) worst; in-place.</li>
+                <li><b>Heap Sort:</b> Uses max-heap; O(n log n) always; in-place but not stable.</li>
+                <li><b>Counting/Radix Sort:</b> Non-comparison sorts; O(n+k) — efficient for integers in known range.</li>
+                <li><b>When to use what:</b> Merge for stability; Quick for cache performance; Counting/Radix for integers.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-sort')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-dp">
+            <h3>💡 Dynamic Programming</h3>
+            <ul>
+                <li>DP breaks problems into overlapping subproblems and stores results to avoid recomputation.</li>
+                <li><b>Top-Down (Memoization):</b> Recursion + cache (usually a hashmap or array).</li>
+                <li><b>Bottom-Up (Tabulation):</b> Iterative; fill a table from base cases up.</li>
+                <li><b>Classic Patterns:</b> 0/1 Knapsack, Longest Common Subsequence, Coin Change, Edit Distance, Matrix Chain Multiplication.</li>
+                <li><b>State Design:</b> Identify what changes between subproblems — that's your state variable(s).</li>
+                <li><b>Key Problems:</b> Fibonacci, Climbing Stairs, Longest Increasing Subsequence, House Robber, Partition Equal Subset Sum.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-dp')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-search">
+            <h3>🔍 Searching</h3>
+            <ul>
+                <li><b>Linear Search:</b> O(n) — check each element; works on unsorted arrays.</li>
+                <li><b>Binary Search:</b> O(log n) — requires sorted array; halves search space each step.</li>
+                <li><b>Binary Search on Answer:</b> Powerful pattern — "is it possible to achieve X?" → binary search over answer space.</li>
+                <li><b>Ternary Search:</b> Finds minimum/maximum of unimodal functions in O(log n).</li>
+                <li><b>Key Problems:</b> Search in Rotated Sorted Array, Find Peak Element, Koko Eating Bananas, Minimum in Rotated Sorted Array.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-search')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-hash">
+            <h3>🗂️ Hashing</h3>
+            <ul>
+                <li>Hash maps store key-value pairs with O(1) average lookup, insert, delete.</li>
+                <li><b>Hash Function:</b> Maps keys to bucket indices; good functions minimize collisions.</li>
+                <li><b>Collision Handling:</b> Chaining (linked list at bucket) vs. Open Addressing (linear probing).</li>
+                <li><b>Hash Set:</b> A hash map where only keys matter — used to check membership in O(1).</li>
+                <li><b>Key Problems:</b> Two Sum, Group Anagrams, Longest Consecutive Sequence, Subarray Sum Equals K.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-hash')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-trie">
+            <h3>🌳 Tries (Prefix Trees)</h3>
+            <ul>
+                <li>A trie is a tree where each path from root to node represents a string prefix.</li>
+                <li><b>Insert/Search:</b> Both O(L) where L = length of the word — independent of number of stored words.</li>
+                <li><b>Use Cases:</b> Autocomplete, spell checker, IP routing, dictionary word search.</li>
+                <li><b>Compressed Trie (Radix Tree):</b> Merges single-child nodes to save space.</li>
+                <li><b>Key Problems:</b> Implement Trie, Word Search II, Design Add and Search Words Data Structure.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-trie')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="dsa-complexity">
+            <h3>⏱️ Complexity Analysis</h3>
+            <ul>
+                <li><b>Big-O Notation:</b> Describes worst-case growth rate: O(1) &lt; O(log n) &lt; O(n) &lt; O(n log n) &lt; O(n²) &lt; O(2ⁿ).</li>
+                <li><b>Time Complexity:</b> Count dominant operations as input size n grows.</li>
+                <li><b>Space Complexity:</b> Count extra memory used (excluding input). Recursion uses O(depth) stack space.</li>
+                <li><b>Amortized Analysis:</b> Dynamic array doubling costs O(1) amortized per push even though some pushes are O(n).</li>
+                <li><b>Trade-offs:</b> Often time and space are inversely related — hash maps trade space for time.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('dsa-complexity')">✖ Close</button>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════ MATH FOR AI ═══════════════════════════════════════ -->
+    <div class="content-area" id="math">
+        <h2><span>Math for Artificial Intelligence</span></h2>
+        <p>Build the mathematical foundation that powers Machine Learning, Deep Learning, and AI research.</p>
+
+        
+
+        <div class="subtopic-grid">
+            <div class="subtopic-card" onclick="showLesson('math-la')">
+                <h3>📐 Linear Algebra</h3>
+                <p>Vectors, matrices, eigenvalues</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-calc')">
+                <h3>📈 Calculus</h3>
+                <p>Derivatives, gradients, chain rule</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-prob')">
+                <h3>🎲 Probability</h3>
+                <p>Distributions, Bayes' theorem</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-stats')">
+                <h3>📊 Statistics</h3>
+                <p>Mean, variance, hypothesis testing</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-optim')">
+                <h3>🎯 Optimization</h3>
+                <p>Gradient descent, convexity</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-info')">
+                <h3>🔏 Information Theory</h3>
+                <p>Entropy, KL divergence, cross-entropy</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-graph')">
+                <h3>🔵 Graph Theory for AI</h3>
+                <p>Graph neural networks basics</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-discrete')">
+                <h3>🔣 Discrete Math</h3>
+                <p>Logic, sets, combinatorics</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-num')">
+                <h3>🔬 Numerical Methods</h3>
+                <p>Floating point, numerical stability</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('math-fourier')">
+                <h3>🌊 Fourier & Transforms</h3>
+                <p>FFT, signal processing for AI</p>
+            </div>
+        </div>
+
+        <!-- LESSON PANELS for MATH -->
+        <div class="lesson-panel" id="math-la">
+            <h3>📐 Linear Algebra</h3>
+            <ul>
+                <li><b>Vectors & Matrices:</b> Vectors represent data points/features. Matrices represent linear transformations and datasets.</li>
+                <li><b>Matrix Multiplication:</b> Core to neural network forward passes — each layer computes Wx + b.</li>
+                <li><b>Dot Product:</b> Measures similarity between vectors; cosine similarity = dot product divided by product of norms.</li>
+                <li><b>Eigenvalues & Eigenvectors:</b> Av = λv. Used in PCA to find directions of maximum variance.</li>
+                <li><b>SVD (Singular Value Decomposition):</b> Decomposes matrices into U·Σ·Vᵀ — fundamental to recommendation systems, image compression, LSA.</li>
+                <li><b>Span, Rank, Null Space:</b> Rank tells you the effective dimensionality of a transformation; null space tells you what information is lost.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-la')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-calc">
+            <h3>📈 Calculus for AI</h3>
+            <ul>
+                <li><b>Derivatives:</b> Measure rate of change. In ML, derivatives of the loss function tell us which direction to move weights.</li>
+                <li><b>Partial Derivatives:</b> Derivative of a function with respect to one variable while others are held constant.</li>
+                <li><b>Gradient:</b> Vector of all partial derivatives. Points in the direction of steepest ascent of a function.</li>
+                <li><b>Chain Rule:</b> d/dx f(g(x)) = f'(g(x))·g'(x). This is the engine behind backpropagation in neural networks.</li>
+                <li><b>Jacobian & Hessian:</b> Jacobian = matrix of first-order partials; Hessian = matrix of second-order partials (curvature).</li>
+                <li><b>Integrals in ML:</b> Used in computing expectations, marginalizing distributions, and normalizing probability distributions.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-calc')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-prob">
+            <h3>🎲 Probability</h3>
+            <ul>
+                <li><b>Probability Axioms:</b> P(A) ∈ [0,1]; P(Ω)=1; P(A∪B) = P(A)+P(B) for disjoint events.</li>
+                <li><b>Conditional Probability:</b> P(A|B) = P(A∩B)/P(B) — probability of A given B occurred.</li>
+                <li><b>Bayes' Theorem:</b> P(A|B) = P(B|A)·P(A) / P(B). The foundation of Bayesian ML and spam filters.</li>
+                <li><b>Key Distributions:</b> Gaussian (normal), Bernoulli, Binomial, Poisson, Categorical, Dirichlet.</li>
+                <li><b>Expected Value & Variance:</b> E[X] is the mean; Var(X) = E[(X−μ)²] measures spread.</li>
+                <li><b>MLE vs MAP:</b> Maximum Likelihood finds parameters that maximize data probability; MAP adds a prior (Bayesian).</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-prob')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-stats">
+            <h3>📊 Statistics</h3>
+            <ul>
+                <li><b>Descriptive Statistics:</b> Mean, median, mode, standard deviation, IQR — summarize data before modeling.</li>
+                <li><b>Covariance & Correlation:</b> Covariance measures how two variables change together; correlation normalizes to [-1,1].</li>
+                <li><b>Hypothesis Testing:</b> Set up H₀ (null); compute p-value; reject if p &lt; α (usually 0.05).</li>
+                <li><b>Central Limit Theorem:</b> Sample means of any distribution approach a Gaussian as n→∞. Justifies Gaussian assumptions in ML.</li>
+                <li><b>Bias-Variance Tradeoff:</b> High bias = underfitting; high variance = overfitting. Goal: minimize total error = bias² + variance + noise.</li>
+                <li><b>Confidence Intervals:</b> Range of values likely to contain the true parameter at a given confidence level.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-stats')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-optim">
+            <h3>🎯 Optimization</h3>
+            <ul>
+                <li><b>Gradient Descent:</b> θ ← θ − α·∇L(θ). Iteratively move weights in the direction that reduces loss.</li>
+                <li><b>Learning Rate α:</b> Too large → diverge; too small → slow convergence. Learning rate schedules adapt α over time.</li>
+                <li><b>SGD vs Mini-Batch:</b> Stochastic GD uses 1 sample; mini-batch uses k samples — balances speed and stability.</li>
+                <li><b>Adam Optimizer:</b> Combines momentum (first moment) and RMSProp (second moment) for adaptive learning rates per parameter.</li>
+                <li><b>Convexity:</b> Convex functions have a single global minimum — guaranteed convergence. Most neural network losses are non-convex.</li>
+                <li><b>Regularization:</b> L1 (Lasso) adds |w|; L2 (Ridge) adds w². Both penalize large weights to prevent overfitting.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-optim')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-info">
+            <h3>🔏 Information Theory</h3>
+            <ul>
+                <li><b>Entropy H(X):</b> Measures average uncertainty in a distribution. H(X) = −Σ p(x) log₂ p(x). Higher entropy = more uncertainty.</li>
+                <li><b>Cross-Entropy:</b> H(p,q) = −Σ p(x) log q(x). Used as the loss function in classification models.</li>
+                <li><b>KL Divergence:</b> D_KL(P‖Q) measures how different distribution Q is from reference P. Non-symmetric; always ≥ 0.</li>
+                <li><b>Mutual Information:</b> Measures how much knowing X tells us about Y. Used in feature selection.</li>
+                <li><b>Log-Likelihood:</b> Maximizing log-likelihood is equivalent to minimizing cross-entropy loss in classification.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-info')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-graph">
+            <h3>🔵 Graph Theory for AI</h3>
+            <ul>
+                <li><b>Graphs in AI:</b> Social networks, knowledge graphs, molecular structures, and scene graphs are naturally represented as graphs.</li>
+                <li><b>Adjacency Matrix vs List:</b> Matrix: O(V²) space, O(1) edge lookup. List: O(V+E) space, O(degree) edge lookup.</li>
+                <li><b>Graph Neural Networks (GNNs):</b> Learn node embeddings by aggregating features from neighbors — used in drug discovery, fraud detection.</li>
+                <li><b>PageRank:</b> Iterative algorithm assigning importance to nodes based on in-links — the original Google algorithm.</li>
+                <li><b>Spectral Graph Theory:</b> Uses eigenvalues of the graph Laplacian — foundation of spectral clustering and graph convolutions.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-graph')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-discrete">
+            <h3>🔣 Discrete Mathematics</h3>
+            <ul>
+                <li><b>Logic & Boolean Algebra:</b> AND, OR, NOT, XOR — the basis of digital circuits and decision trees.</li>
+                <li><b>Set Theory:</b> Union, intersection, complement. Probability is built on set theory (sample space = universal set).</li>
+                <li><b>Combinatorics:</b> Permutations (nPr) and combinations (nCr) — used in probability, beam search, hyperparameter search spaces.</li>
+                <li><b>Proof Techniques:</b> Direct proof, proof by contradiction, induction — essential for analyzing algorithm correctness.</li>
+                <li><b>Recurrence Relations:</b> T(n) = 2T(n/2) + O(n) → O(n log n). Master theorem solves divide-and-conquer recurrences.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-discrete')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-num">
+            <h3>🔬 Numerical Methods</h3>
+            <ul>
+                <li><b>Floating Point:</b> Computers represent real numbers approximately. Understand IEEE 754 to avoid precision errors in ML.</li>
+                <li><b>Numerical Stability:</b> Avoid subtracting two nearly-equal numbers; use the log-sum-exp trick in softmax to prevent overflow.</li>
+                <li><b>Root Finding:</b> Newton-Raphson method iteratively refines estimates of function zeros — underpins some optimization routines.</li>
+                <li><b>Numerical Integration:</b> Trapezoidal rule, Simpson's rule — used when closed-form integrals (expectations) are intractable.</li>
+                <li><b>Matrix Factorizations:</b> LU, QR, Cholesky decompositions — used in solving linear systems and least-squares problems efficiently.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-num')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="math-fourier">
+            <h3>🌊 Fourier & Transforms</h3>
+            <ul>
+                <li><b>Fourier Series:</b> Any periodic signal can be decomposed into a sum of sine and cosine waves.</li>
+                <li><b>Fourier Transform:</b> Converts a time-domain signal into the frequency domain — reveals which frequencies are present.</li>
+                <li><b>FFT (Fast Fourier Transform):</b> Computes DFT in O(n log n) instead of O(n²) — used in audio processing and CNNs.</li>
+                <li><b>Convolution Theorem:</b> Convolution in time = multiplication in frequency. Why CNNs are efficient with frequency-domain tricks.</li>
+                <li><b>Wavelets:</b> Like Fourier but localized in both time and frequency — useful for non-stationary signals and image compression (JPEG2000).</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('math-fourier')">✖ Close</button>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════ FWD ═══════════════════════════════════════ -->
+    <div class="content-area" id="fwd">
+        <h2><span>Full Stack Web Development (FWD)</span></h2>
+        <p>Go from zero to full-stack developer. Learn everything from HTML basics to deploying scalable applications on the cloud.</p>
+
+        
+
+        <div class="subtopic-grid">
+            <div class="subtopic-card" onclick="showLesson('fwd-html')">
+                <h3>🏗️ HTML5</h3>
+                <p>Semantic markup, forms, accessibility</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-css')">
+                <h3>🎨 CSS3 & Responsive</h3>
+                <p>Flexbox, Grid, media queries</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-js')">
+                <h3>⚡ JavaScript</h3>
+                <p>ES6+, DOM, async/await, APIs</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-react')">
+                <h3>⚛️ React.js</h3>
+                <p>Components, hooks, state management</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-node')">
+                <h3>🟢 Node.js & Express</h3>
+                <p>Server-side JS, REST APIs</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-db')">
+                <h3>🗄️ Databases</h3>
+                <p>SQL, MongoDB, ORM/ODM</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-auth')">
+                <h3>🔐 Authentication</h3>
+                <p>JWT, OAuth, sessions, cookies</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-api')">
+                <h3>🔌 REST & GraphQL APIs</h3>
+                <p>Design, CRUD, rate limiting</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-deploy')">
+                <h3>☁️ Deployment & DevOps</h3>
+                <p>Docker, CI/CD, cloud platforms</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-git')">
+                <h3>🔀 Git & Version Control</h3>
+                <p>Branching, merging, collaboration</p>
+            </div>
+            <div class="subtopic-card" onclick="showLesson('fwd-perf')">
+                <h3>🚀 Performance & Security</h3>
+                <p>Caching, XSS, CORS, HTTPS</p>
+            </div>
+        </div>
+
+        <!-- LESSON PANELS for FWD -->
+        <div class="lesson-panel" id="fwd-html">
+            <h3>🏗️ HTML5</h3>
+            <ul>
+                <li><b>Semantic HTML:</b> Use &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;section&gt;, &lt;footer&gt; — improves SEO and accessibility.</li>
+                <li><b>Forms:</b> &lt;input&gt; types (text, email, number, date, range), &lt;textarea&gt;, &lt;select&gt;, form validation attributes (required, pattern, min/max).</li>
+                <li><b>Media Elements:</b> &lt;video&gt;, &lt;audio&gt;, &lt;canvas&gt;, &lt;svg&gt; — natively embed multimedia without plugins.</li>
+                <li><b>Accessibility (a11y):</b> Use alt text on images, ARIA roles, proper heading hierarchy (h1→h2→h3), keyboard navigability.</li>
+                <li><b>Meta Tags:</b> &lt;meta charset&gt;, viewport, og: tags for social sharing, description for SEO.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-html')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-css">
+            <h3>🎨 CSS3 & Responsive Design</h3>
+            <ul>
+                <li><b>Flexbox:</b> 1D layout system. Use display:flex with justify-content, align-items, flex-wrap for rows/columns.</li>
+                <li><b>CSS Grid:</b> 2D layout system. Define grid-template-columns and grid-template-rows; place items with grid-area.</li>
+                <li><b>Responsive Design:</b> Use media queries (@media), relative units (em, rem, %, vw/vh), and mobile-first approach.</li>
+                <li><b>CSS Variables (Custom Properties):</b> --primary-color: #e63; reuse values and enable easy theming.</li>
+                <li><b>Animations & Transitions:</b> transition: property duration easing; @keyframes for multi-step animations; will-change for GPU acceleration.</li>
+                <li><b>CSS Preprocessors:</b> SASS/SCSS adds variables, nesting, mixins, extends — compiles to standard CSS.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-css')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-js">
+            <h3>⚡ JavaScript (ES6+)</h3>
+            <ul>
+                <li><b>ES6+ Features:</b> let/const, arrow functions, template literals, destructuring, spread/rest operators, optional chaining (?.), nullish coalescing (??).</li>
+                <li><b>DOM Manipulation:</b> querySelector, addEventListener, createElement, classList.toggle — the bridge between JS and HTML.</li>
+                <li><b>Async JS:</b> Callbacks → Promises → async/await. Use fetch() for HTTP requests; handle errors with try/catch.</li>
+                <li><b>Closures & Scope:</b> Functions capture variables from their outer scope — enables module patterns, memoization, data privacy.</li>
+                <li><b>Event Loop:</b> JS is single-threaded; async tasks (setTimeout, fetch) are handled by the Web APIs + callback queue + event loop.</li>
+                <li><b>Modules:</b> ES Modules (import/export) organize code into reusable, encapsulated files.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-js')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-react">
+            <h3>⚛️ React.js</h3>
+            <ul>
+                <li><b>Components:</b> Functional components return JSX (HTML-in-JS). Split UI into reusable, composable pieces.</li>
+                <li><b>Props & State:</b> Props = data passed from parent (read-only). State = internal data managed with useState() hook.</li>
+                <li><b>useEffect:</b> Runs side effects (fetch data, subscriptions, timers) after render. Cleanup function prevents memory leaks.</li>
+                <li><b>Virtual DOM:</b> React diffs the virtual DOM against the real DOM and only updates changed nodes — efficient re-rendering.</li>
+                <li><b>Context API & Redux:</b> Context for global state without prop drilling; Redux for complex state with actions and reducers.</li>
+                <li><b>React Router:</b> Declarative routing with &lt;BrowserRouter&gt;, &lt;Route&gt;, &lt;Link&gt;, useNavigate, useParams hooks.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-react')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-node">
+            <h3>🟢 Node.js & Express</h3>
+            <ul>
+                <li><b>Node.js:</b> V8-powered server-side JavaScript runtime. Non-blocking I/O makes it excellent for high-concurrency apps.</li>
+                <li><b>npm / package.json:</b> Node Package Manager manages dependencies; scripts run build/test/start commands.</li>
+                <li><b>Express.js:</b> Minimal web framework for building REST APIs. Define routes: app.get('/users', handler).</li>
+                <li><b>Middleware:</b> Functions that run between request and response (authentication, logging, body parsing). app.use(middleware).</li>
+                <li><b>MVC Pattern:</b> Model (data/DB), View (response/template), Controller (business logic) — keeps code organized and testable.</li>
+                <li><b>Environment Variables:</b> Use dotenv to manage secrets (DB_URI, JWT_SECRET) without hardcoding them.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-node')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-db">
+            <h3>🗄️ Databases</h3>
+            <ul>
+                <li><b>SQL (PostgreSQL/MySQL):</b> Relational databases store data in tables. Use SELECT, JOIN, WHERE, GROUP BY, indexes for performance.</li>
+                <li><b>NoSQL (MongoDB):</b> Document-based storage using JSON-like BSON. Flexible schema ideal for unstructured or rapidly-changing data.</li>
+                <li><b>ORM (Prisma / Sequelize):</b> Map JS objects to database tables — write JS instead of raw SQL; enables migrations.</li>
+                <li><b>ODM (Mongoose):</b> MongoDB object modeling for Node.js — define schemas, models, and validation.</li>
+                <li><b>Indexing:</b> B-tree indexes speed up SELECT queries but slow INSERT/UPDATE — add them on frequently-queried columns.</li>
+                <li><b>Transactions & ACID:</b> Ensure data integrity: Atomicity, Consistency, Isolation, Durability — critical for financial apps.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-db')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-auth">
+            <h3>🔐 Authentication & Authorization</h3>
+            <ul>
+                <li><b>Sessions & Cookies:</b> Server stores session data; client holds a session ID in a cookie. Simple but requires server storage.</li>
+                <li><b>JWT (JSON Web Tokens):</b> Stateless tokens with header.payload.signature. Server validates signature — no session storage needed.</li>
+                <li><b>OAuth 2.0:</b> Delegate authentication to providers (Google, GitHub). User logs in with their existing account; you get an access token.</li>
+                <li><b>Password Hashing:</b> Never store plaintext. Use bcrypt (cost factor ≥ 12) — adds salt and is intentionally slow to prevent brute force.</li>
+                <li><b>Role-Based Access Control (RBAC):</b> Assign roles (admin, user, guest) and check permissions in middleware before serving routes.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-auth')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-api">
+            <h3>🔌 REST & GraphQL APIs</h3>
+            <ul>
+                <li><b>REST Principles:</b> Stateless, resource-based URLs (/users/:id), HTTP verbs (GET, POST, PUT, PATCH, DELETE), JSON responses.</li>
+                <li><b>HTTP Status Codes:</b> 200 OK, 201 Created, 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found, 500 Server Error.</li>
+                <li><b>GraphQL:</b> Client specifies exactly what data it needs — no over-fetching. Single endpoint; queries and mutations defined with schema.</li>
+                <li><b>API Versioning:</b> /api/v1/users vs /api/v2/users — allows breaking changes without breaking existing clients.</li>
+                <li><b>Rate Limiting:</b> Limit requests per IP/user (e.g., 100 req/min) using express-rate-limit to prevent abuse and DDoS.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-api')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-deploy">
+            <h3>☁️ Deployment & DevOps</h3>
+            <ul>
+                <li><b>Docker:</b> Containerize apps into portable images with a Dockerfile. docker-compose orchestrates multi-container apps (app + DB).</li>
+                <li><b>CI/CD:</b> GitHub Actions / GitLab CI automate test → build → deploy on every push. Catches bugs before production.</li>
+                <li><b>Cloud Platforms:</b> Vercel/Netlify for frontend; Render/Railway for backends; AWS/GCP/Azure for enterprise scale.</li>
+                <li><b>Environment Management:</b> Dev → Staging → Production pipeline. Staging mirrors production to catch issues before release.</li>
+                <li><b>Monitoring & Logging:</b> Use services like Sentry (errors), DataDog (metrics), Logtail (logs) to observe production health.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-deploy')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-git">
+            <h3>🔀 Git & Version Control</h3>
+            <ul>
+                <li><b>Core Commands:</b> git init, clone, add, commit, push, pull, fetch, status, log.</li>
+                <li><b>Branching:</b> git branch feature/login; git checkout -b; work in isolation without affecting main.</li>
+                <li><b>Merging vs Rebasing:</b> Merge preserves branch history; rebase creates a linear history — team convention matters.</li>
+                <li><b>Pull Requests / Code Review:</b> PR workflow: fork or branch → commit → PR → review → merge. Enforces code quality.</li>
+                <li><b>Git Flow vs Trunk-Based:</b> Git Flow uses feature/release/hotfix branches; Trunk-Based Development keeps everything on main with feature flags.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-git')">✖ Close</button>
+        </div>
+        <div class="lesson-panel" id="fwd-perf">
+            <h3>🚀 Performance & Security</h3>
+            <ul>
+                <li><b>Caching:</b> Browser cache, CDN (CloudFront/Cloudflare), server-side cache (Redis) — reduce latency and server load dramatically.</li>
+                <li><b>Code Splitting & Lazy Loading:</b> Split JS bundles by route; load images lazily — reduces initial page load time.</li>
+                <li><b>XSS (Cross-Site Scripting):</b> Sanitize user input; use CSP headers; never use innerHTML with user data.</li>
+                <li><b>CSRF:</b> Forged requests from malicious sites. Mitigate with CSRF tokens and SameSite cookie attribute.</li>
+                <li><b>HTTPS & TLS:</b> Encrypt all traffic. Use Let's Encrypt for free SSL certificates. HTTP/2 multiplexes requests over a single connection.</li>
+                <li><b>CORS:</b> Cross-Origin Resource Sharing — configure allowed origins in your backend to control which domains can call your API.</li>
+            </ul>
+            <button class="close-btn" onclick="closeLesson('fwd-perf')">✖ Close</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>Copyright &copy; 2026 <span>LEARNO</span>. All rights reserved.</p>
+    </div>
+
+    <script>
+// TOPIC SWITCH 
+function showTopic(id, btn) {
+    let sections = document.getElementsByClassName("content-area");
+    for (let i = 0; i < sections.length; i++) {
+        sections[i].style.display = "none";
+    }
+
+    let buttons = document.getElementsByClassName("tab-btn");
+    for (let i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove("active");
+    }
+
+    document.getElementById(id).style.display = "block";
+    btn.classList.add("active");
+}
+
+
+
+function showLesson(id) {
+    // hide all lessons
+    let lessons = document.getElementsByClassName("lesson-panel");
+    for (let i = 0; i < lessons.length; i++) {
+        lessons[i].style.display = "none";
+    }
+
+    // show clicked lesson
+    document.getElementById(id).style.display = "block";
+}
+
+
+// ✅ ADD THIS (for close button)
+function closeLesson(id) {
+    document.getElementById(id).style.display = "none";
+}
+</script>
+</body>
+</html>

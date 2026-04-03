@@ -1,0 +1,204 @@
+@font-face {
+            font-family: myFont;
+            src: url("BoldGeriovRegular-aYm1J.ttf");
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(0, 0, 0);
+            font-family: myFont;
+        }
+
+        span {
+            color: rgb(152, 25, 25);
+        }
+
+        /* ── NAV ── */
+        .div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .div h1 { font-size: 2rem; }
+
+        .login {
+            display: flex;
+            gap: 20px;
+            justify-content: flex-end;
+            padding: 20px;
+        }
+
+        .btn {
+            border: 5px solid rgb(241, 238, 238);
+            background-color: rgba(222, 215, 25, 0.87);
+            border-radius: 40px;
+            font-family: myFont;
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: rgba(176, 174, 19, 0.788);
+            transform: scale(1.1);
+        }
+
+        /* ── banner ── */
+        .div1 {
+            border: 5px solid black;
+            background-color: rgba(255, 255, 255, 0.726);
+            padding: 5% 5% 4% 5%;
+            border-radius: 40px;
+            font-family: myFont;
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .div1 p {
+            font-size: 22px;
+            padding-top: 10px;
+        }
+
+        /* ── MARQUEE ── */
+        .moving { margin: 10px 0 20px 0; }
+
+        marquee {
+            color: rgb(186, 215, 23);
+            font-size: 32px;
+            font-weight: bold;
+            font-family: myFont;
+        }
+
+        /* ── BIG LABEL ── */
+        .big-label {
+            border: 5px solid black;
+            background-color: rgba(222, 215, 25, 0.87);
+            padding: 20px 5%;
+            border-radius: 40px;
+            font-family: myFont;
+            font-size: 32px;
+            margin: 30px 0 18px 0;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+
+        /* ── SECTION HEADING ── */
+        .section-heading {
+            border: 5px solid black;
+            background-color: rgba(238, 232, 232, 0.945);
+            padding: 18px 5%;
+            border-radius: 40px;
+            font-family: myFont;
+            font-size: 26px;
+            margin: 22px 0 14px 0;
+        }
+
+        .section-heading h2 { font-size: 30px; }
+        .section-heading p  { font-size: 18px; margin-top: 6px; }
+
+        /* ── QUESTION CARD ── */
+        .q-card {
+            border: 3px solid rgb(241, 238, 238);
+            background-color: rgba(238, 232, 232, 0.945);
+            padding: 20px 28px;
+            border-radius: 20px;
+            font-family: myFont;
+            font-size: 20px;
+            margin: 12px 0;
+        }
+
+        .q-card .q-num {
+            color: rgb(152, 25, 25);
+            font-size: 15px;
+            margin-bottom: 6px;
+        }
+
+        .q-card .q-text {
+            font-size: 21px;
+            line-height: 1.5;
+            margin-bottom: 14px;
+        }
+
+        /* ── OPTIONS ── */
+        .options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .opt {
+            border: 3px solid rgba(184, 238, 23, 0.781);
+            background-color: rgba(91, 165, 34, 0.25);
+            border-radius: 16px;
+            font-family: myFont;
+            font-size: 18px;
+            padding: 10px 20px;
+            min-width: 200px;
+        }
+
+        /* ── ANSWER CARD ── */
+        .a-card {
+            border: 3px solid rgba(184, 238, 23, 0.781);
+            background-color: rgba(211, 208, 14, 0.35);
+            padding: 18px 28px;
+            border-radius: 20px;
+            font-family: myFont;
+            font-size: 20px;
+            margin: 12px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .a-card .a-num {
+            color: rgb(152, 25, 25);
+            font-size: 15px;
+            min-width: 80px;
+            padding-top: 3px;
+        }
+
+        .a-card .a-content { flex: 1; }
+
+        .a-card .a-q {
+            font-size: 17px;
+            color: #333;
+            margin-bottom: 6px;
+            line-height: 1.4;
+        }
+
+        .a-card .a-ans {
+            font-size: 21px;
+            color: rgb(30, 100, 5);
+            font-weight: bold;
+        }
+
+        /* ── DIVIDER ── */
+        .divider {
+            border: none;
+            border-top: 4px dashed rgba(186, 215, 23, 0.5);
+            margin: 40px 0;
+        }
+
+        /* ── FOOTER ── */
+        .footer {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            width: 100%;
+            font-family: myFont;
+            font-size: 18px;
+            margin-top: 30px;
+        }
+
+        .footer span { color: rgb(215, 23, 23); }
